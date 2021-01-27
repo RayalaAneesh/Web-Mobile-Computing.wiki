@@ -36,6 +36,10 @@ Below output consists of demonstration on block level and inline elements
 
 ![Cube styles](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP2/Documentation/cube_styles.png)
 
+# Final Output of cube
+
+![Cube Final Output](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP2/Documentation/Cube_final_output.png)
+
 # Google Recent Tabs
 
 ## html for google recent tabs
@@ -45,3 +49,7 @@ Below output consists of demonstration on block level and inline elements
 ## Css for Google list
 
 ![Google List Styles](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP2/Documentation/google_list_styles.png)
+
+# Final output for Google Recent tabs
+![Google Recent tabs output](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP2/Documentation/Google_List_Final_Output.png)
+
