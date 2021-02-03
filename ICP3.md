@@ -30,13 +30,13 @@ Below image the implementation of logic of rock-paper-scissor
 
 In this we are asked to do a responsive web design which should be compatable to all the screens(PC,TABLET,MOBILE) and to achieve this bootstrap is used which is a framework with all the classes defined and can be used.
 
-** HTML ** of Responsive Web Design.
+**HTML** of Responsive Web Design.
 
 ![rwd-html](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP3/Documentation/Images/rwd_html.png)
 
 ![rwd-html2](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP3/Documentation/Images/rwd_html2.png)
 
-** CSS ** of Responsive Web Design.
+**CSS** of Responsive Web Design.
 
 ![rwd-css](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP3/Documentation/Images/rwd_css.png)
 
