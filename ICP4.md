@@ -48,7 +48,7 @@ When mouse leaves offImage() is called and the background-image and text is set 
 
 **JS** images
 
-1. This is about targeting the elements for the future use.
+1. This is about targeting the elements for the future use. And the 2 event listeners search and searchButton are used when users either tries to click the search button or when he hits the enter key. Those function calls the result() and passes the obtained return value to the html().
 
 ![js-targets](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/Github_target.png)
 
