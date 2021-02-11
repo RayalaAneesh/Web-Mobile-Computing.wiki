@@ -72,6 +72,8 @@ When mouse leaves offImage() is called and the background-image and text is set 
 
 2. After searching 
 
+These outputs display users github name,login name, avatar, github link, joined date etc.
+
 ![search](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/Output2.png)
 
 3. Another search of user.
