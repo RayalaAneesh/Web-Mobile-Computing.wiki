@@ -1,20 +1,24 @@
-# This is a wiki page for ICP3
+# This is a wiki page for ICP4
 
 ## Image hovering task.
 
-Images are displayed into the box when mouse is on the image and image need to go when mouse is out. For this task I've used javascript event listeners and took advantage of the events **mouseover** and **mouseout**. 
+Images are displayed into the box when mouse is on the image and the image needs to be off when mouse is out. For this task I've used javascript event listeners and took advantage of the two mouse events **mouseover** and **mouseout**. 
 
 **HTML** for hovering task
 
 ![html_hover](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/hover_html.png)
 
-## There is no change in the **CSS** file as i was using the same one that given to me in the ICP.
+## There is no change in the **CSS** file as i was using the same one that is given to me in the class.
 
-**JS** file for targetting the elements
+**JS** file for targeting the elements
+
+Initially all the values that are needed are targeted using the querySelector() and stored in the variables. And eventlisteners for all the targeted variables are done and respective functions are called for displaying and removing images.
 
 ![target](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/hover_target_elements.png)
 
 Hovered functions
+
+displayFunction() takes 2 parameters image and the text. image is displayed by targeting the **image** variable and modifying the style attribute and similarly same is done for the text.
 
 ![Hovered-Functions](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/hover_functions.png)
 
