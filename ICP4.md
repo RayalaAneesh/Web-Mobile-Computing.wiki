@@ -64,7 +64,9 @@ When mouse leaves offImage() is called and the background-image and text is set 
 
 ![notFound()](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/github_notfound.png)
 
-# OUPUTS for github user finder.
+# OUPUTS for github user finder. 
+
+Task was responsive and is compatable to all devices.
 
 1. HTML file when loaded.
 
@@ -79,7 +81,14 @@ These outputs display users github name,login name, avatar, github link, joined 
 3. Another search of user.
 
 ![output3](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/Output3.png)
- 
+
+4. Tablet view.
+
+![Tablet](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/Tablet.png)
+
+5. Mobile view
+
+![Mobile view](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP4/Documentation/Images/Mobile.png)
 
 
 
