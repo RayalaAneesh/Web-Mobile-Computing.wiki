@@ -29,6 +29,24 @@ The core part of the countdown is the timer function where days,hours,minutes,se
 
 ## TODO TASK
 
+HTML file for TODO task
+
+![html-todo](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP5/Documentation/Images/todo-html.png)
+
+**CSS** image file for todo task
+
+css file mostly targets all the table elements to customize them and additionally bootstrap was added to make the website itself responsive.
+
+![todo-css](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP5/Documentation/Images/todo-css.png)
+
+**TS** file for todo task
+
+For todo typescript file data(todolist items) are added to the list called employees by calling the function addEmployee() and similarly list items are deleted by calling another function deleteEmployee().
+
+![todo-ts](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP5/Documentation/Images/todo-ts.png)
+
+![todo-ts](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP5/Documentation/Images/todo-ts-2.png)
+
 
 # OUTPUTS
 
