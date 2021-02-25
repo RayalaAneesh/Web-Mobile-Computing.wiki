@@ -8,7 +8,7 @@ The API's used are foursquare for fetching information of locations. And Edamam 
 
 ![searchabr](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP6/Documentation/Images/SearchBar%26Recipe.png)
 
-2. Location information is displayed in the below image
+2. Location information is displayed in the below image that is information that we are going to get from the return values from the function **getVenues**
 
 ![location](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP6/Documentation/Images/LocationCode.png)
 
@@ -20,7 +20,7 @@ The API's used are foursquare for fetching information of locations. And Edamam 
 
 ![bothapi's](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP6/Documentation/Images/BothAPI's.png)
 
-5. This is another of calling the api which we decorators to transfer the output from the child component to the parent componet. Also we are using the **params** to pass the additional components.
+5. This is another of calling the api which we use decorators to transfer the output from the child component to the parent componet. Also we are using the **params** to pass the additional components.
 
 ![another](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP6/Documentation/Images/Another%20Way.png)
 
