@@ -18,7 +18,7 @@ The API's used are foursquare for fetching information of locations. And Edamam 
 
 4. Api's information here  in the below image api's are called and data obtained from that are looped using the **map()** and the values from the individual item are fetched and returned which are used in the searchbar html component for displaying.
 
-![Api's](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP6/Documentation/Images/Declarations.png)
+![bothapi's](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP6/Documentation/Images/BothAPI's.png)
 
 5. This is another of calling the api which we decorators to transfer the output from the child component to the parent componet. Also we are using the **params** to pass the additional components.
 
