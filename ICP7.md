@@ -30,11 +30,11 @@ For this ICP i've used local connection instead of using with cloud. And initial
 
 ![book_create_ts](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP7/Documentaion/Images/book_edit_ts.png)
 
-## Book Details and Deletion of Book HTML Code.
+## Book Details and Deletion of Book TS Code.
 
 ![book_detail_delete](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP7/Documentaion/Images/detail_delete_html.png)
 
-# Book Detail and Deletion TS file
+# Book Detail and Deletion HTML file
 
 ![deletion](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP7/Documentaion/Images/detail_delete_ts.png)
 
