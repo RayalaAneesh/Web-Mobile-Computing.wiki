@@ -34,9 +34,9 @@ This ICP helps in understanding how to use API'S in the mobile applications.
 
 1. Initial Screen when app is loaded which displays the list of earthquakes
 
-   ![Output 1](./Documentation/Output1.png)
+   ![Output1](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP10/Documentation/Output1.png)
 
 2. When user clicks on a link he will be transferred to the webpage displaying all the information about that particular data.
 
-   ![Output 2](./Documentation/Output2.png)
+   ![Output2](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP10/Documentation/Output2.png)
 
