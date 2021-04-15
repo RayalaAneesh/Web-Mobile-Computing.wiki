@@ -38,7 +38,7 @@ Reference: https://developers.google.com/maps/documentation/android-api/current-
 
 ![Storage](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP11/Documentation/Storage.png)
 
-6. Storage Retrive Screen
+6. Storage Retrive 
 
 ![Retrive](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP11/Documentation/Storage-Retrive.png)
 
@@ -46,7 +46,7 @@ Reference: https://developers.google.com/maps/documentation/android-api/current-
 
 ![Gallery](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP11/Documentation/Gallery.png)
 
-8. Gallery Home
+8. Gallery
 
 ![Gallery-Screen](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP11/Documentation/Gallery-Home.png)
 
