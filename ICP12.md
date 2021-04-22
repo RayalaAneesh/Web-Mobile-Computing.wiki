@@ -88,3 +88,7 @@ Where this icp is about learning and using firebase in mobile applications and S
 11. SignUp Code
 
    ![SignUp Code](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP12/Documentation/SignUpCode.png)
+
+12. Deletion Code
+
+   ![deletion](https://github.com/RayalaAneesh/Web-Mobile-Computing/blob/master/ICP12/Documentation/FireBaseDeletion.png)
